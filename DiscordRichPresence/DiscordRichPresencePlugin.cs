@@ -44,7 +44,7 @@ namespace DiscordRichPresence
 
         public static bool IsInEOSLobby => EOSLobbyManager.GetFromPlatformSystems()?.isInLobby ?? false;
 
-        public const string GitAccount = "mikhailmikhalchuk";
+        public const string GitAccount = "3E32T";
 
         private void Update()
         {
